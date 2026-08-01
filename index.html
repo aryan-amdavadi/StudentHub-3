@@ -1,907 +1,284 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub | Premium Portal</title>
 
-    <!-- Responsive Viewport -->
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <title>StudentHub - Responsive Student Portal</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-
-    <!-- ==================================================
-         BOOTSTRAP 5 CSS
-    ================================================== -->
-
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-        rel="stylesheet">
-
-
-    <!-- ==================================================
-         CUSTOM CSS
-    ================================================== -->
-
-    <link rel="stylesheet"
-          href="css/style.css">
-
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 
 <body>
 
+    <!-- Ambient Background Elements -->
+    <div class="ambient-blob blob-1"></div>
+    <div class="ambient-blob blob-2"></div>
 
-<!-- ==================================================
-     NAVIGATION
-     Bootstrap Navbar
-================================================== -->
+    <!-- ================= NAVIGATION ================= -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+            <div class="container">
+                <a class="navbar-brand fw-bold brand-gradient" href="#home">
+                    <i class="fa-solid fa-graduation-cap me-2"></i>StudentHub
+                </a>
 
-<header>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation">
+                    <i class="fa-solid fa-bars text-white"></i>
+                </button>
 
-    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
-
-        <div class="container">
-
-            <!-- Logo -->
-
-            <a class="navbar-brand fw-bold"
-               href="#home">
-
-                StudentHub
-
-            </a>
-
-
-            <!-- Mobile Menu Button -->
-
-            <button
-                class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#mainNavigation"
-                aria-controls="mainNavigation"
-                aria-expanded="false"
-                aria-label="Toggle navigation">
-
-                <span class="navbar-toggler-icon"></span>
-
-            </button>
-
-
-            <!-- Navigation Links -->
-
-            <div
-                class="collapse navbar-collapse"
-                id="mainNavigation">
-
-                <ul class="navbar-nav ms-auto">
-
-                    <li class="nav-item">
-
-                        <a class="nav-link"
-                           href="#home">
-
-                            Home
-
-                        </a>
-
-                    </li>
-
-
-                    <li class="nav-item">
-
-                        <a class="nav-link"
-                           href="#about">
-
-                            About
-
-                        </a>
-
-                    </li>
-
-
-                    <li class="nav-item">
-
-                        <a class="nav-link"
-                           href="#register">
-
-                            Register
-
-                        </a>
-
-                    </li>
-
-
-                    <li class="nav-item">
-
-                        <a class="nav-link"
-                           href="#dashboard">
-
-                            Dashboard
-
-                        </a>
-
-                    </li>
-
-
-                    <li class="nav-item">
-
-                        <a class="nav-link"
-                           href="#events">
-
-                            Events
-
-                        </a>
-
-                    </li>
-
-                </ul>
-
+                <div class="collapse navbar-collapse" id="mainNavigation">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#dashboard">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+                        <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                            <a class="btn btn-gradient nav-btn" href="#register">Register Hub</a>
+                        </li>
+                    </ul>
+                </div>
             </div>
+        </nav>
+    </header>
 
-        </div>
+    <main>
+        <!-- ================= HERO SECTION ================= -->
+        <section id="home" class="hero-section">
+            <div class="container relative-z">
+                <div class="hero-content mx-auto text-center">
+                    <div class="badge-glow mb-4 mx-auto">
+                        <span class="text-gradient fw-bold">v2.0 Now Live</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Elevate Your <br>
+                        <span class="text-gradient">Academic Journey</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        The ultimate digital ecosystem designed for modern students. Manage activities, track attendance, and discover campus events in one seamless platform.
+                    </p>
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <a href="#register" class="btn btn-gradient btn-lg px-5">Get Started <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                        <a href="#about" class="btn btn-glass btn-lg px-5">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    </nav>
+        <!-- ================= DASHBOARD SECTION ================= -->
+        <section id="dashboard" class="section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Your <span class="text-gradient">Command Center</span></h2>
+                    <p class="section-description">Real-time insights into your academic performance.</p>
+                </div>
 
-</header>
+                <div class="row g-4 mt-2">
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon bg-cyan"><i class="fa-solid fa-chart-pie"></i></div>
+                            <h3>Attendance</h3>
+                            <div class="stat-value text-gradient-cyan">85%</div>
+                            <p>Overall this semester</p>
+                            <div class="progress mt-3 glass-progress">
+                                <div class="progress-bar bg-gradient-cyan" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon bg-purple"><i class="fa-solid fa-file-signature"></i></div>
+                            <h3>Assignments</h3>
+                            <div class="stat-value text-gradient-purple">8/10</div>
+                            <p>Completed tasks</p>
+                            <div class="progress mt-3 glass-progress">
+                                <div class="progress-bar bg-gradient-purple" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
 
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon bg-orange"><i class="fa-solid fa-calendar-check"></i></div>
+                            <h3>Events</h3>
+                            <div class="stat-value text-gradient-orange">3</div>
+                            <p>Upcoming RSVPs</p>
+                        </div>
+                    </div>
 
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon bg-pink"><i class="fa-solid fa-bell"></i></div>
+                            <h3>Alerts</h3>
+                            <div class="stat-value text-gradient-pink">5</div>
+                            <p>Unread notifications</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<!-- ==================================================
-     MAIN CONTENT
-================================================== -->
+        <!-- ================= ABOUT & REGISTRATION (SPLIT) ================= -->
+        <section id="register" class="section-padding overflow-hidden">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    
+                    <!-- About Content Left -->
+                    <div class="col-lg-6">
+                        <div class="pe-lg-4">
+                            <h2 class="section-title mb-4">Join the <br><span class="text-gradient">StudentHub Network</span></h2>
+                            <p class="text-light-gray mb-4 fs-5">
+                                We are on a mission to centralize your campus life. Stop jumping between outdated portals and step into the future of student management.
+                            </p>
+                            <ul class="feature-list list-unstyled mt-4">
+                                <li><i class="fa-solid fa-check text-cyan"></i> Instant access to campus resources</li>
+                                <li><i class="fa-solid fa-check text-cyan"></i> Real-time grade and attendance syncing</li>
+                                <li><i class="fa-solid fa-check text-cyan"></i> Exclusive invitations to tech workshops</li>
+                            </ul>
+                        </div>
+                    </div>
 
-<main>
+                    <!-- Registration Form Right -->
+                    <div class="col-lg-6">
+                        <div class="glass-card p-4 p-md-5 form-container relative-z">
+                            <div class="glow-border"></div>
+                            <h3 class="mb-4 text-white fw-bold">Create Account</h3>
+                            <form>
+                                <div class="form-floating mb-3 custom-floating">
+                                    <input type="text" class="form-control custom-input" id="name" placeholder="Full Name" required>
+                                    <label for="name">Full Name</label>
+                                </div>
+                                <div class="form-floating mb-3 custom-floating">
+                                    <input type="email" class="form-control custom-input" id="email" placeholder="Email" required>
+                                    <label for="email">University Email</label>
+                                </div>
+                                <div class="form-floating mb-3 custom-floating">
+                                    <input type="tel" class="form-control custom-input" id="phone" placeholder="Phone" required>
+                                    <label for="phone">Phone Number</label>
+                                </div>
+                                <div class="form-floating mb-4 custom-floating">
+                                    <select class="form-select custom-input" id="course" required>
+                                        <option value="" selected disabled>Choose your major</option>
+                                        <option value="1">B.Tech Information Technology</option>
+                                        <option value="2">B.Tech Computer Science</option>
+                                        <option value="3">B.Tech Computer Engineering</option>
+                                    </select>
+                                    <label for="course">Select Program</label>
+                                </div>
+                                <button type="submit" class="btn btn-gradient w-100 py-3 fw-bold fs-6">Initialize Profile <i class="fa-solid fa-rocket ms-2"></i></button>
+                            </form>
+                        </div>
+                    </div>
 
+                </div>
+            </div>
+        </section>
 
-<!-- ==================================================
-     HOME SECTION
-     Custom CSS Flexbox
-================================================== -->
+        <!-- ================= EVENTS SECTION ================= -->
+        <section id="events" class="section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Discover <span class="text-gradient">Experiences</span></h2>
+                    <p class="section-description">Expand your horizons with curated campus events.</p>
+                </div>
 
-<section id="home"
-         class="hero-section">
+                <div class="row g-4 mt-2">
+                    <!-- Event 1 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="glass-card event-card h-100 p-0 overflow-hidden">
+                            <div class="event-img gradient-bg-1"></div>
+                            <div class="p-4">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge bg-cyan-soft text-cyan">Aug 10, 2026</span>
+                                    <span class="text-light-gray fs-7"><i class="fa-solid fa-location-dot me-1"></i> Lab 4</span>
+                                </div>
+                                <h3 class="card-title h5 text-white mb-2">Web3 & Modern UI Dev</h3>
+                                <p class="card-text text-light-gray fs-7 mb-4">Master responsive design, glassmorphism, and modern frontend frameworks.</p>
+                                <a href="#" class="btn btn-glass-outline w-100">RSVP Now</a>
+                            </div>
+                        </div>
+                    </div>
 
+                    <!-- Event 2 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="glass-card event-card h-100 p-0 overflow-hidden">
+                            <div class="event-img gradient-bg-2"></div>
+                            <div class="p-4">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge bg-purple-soft text-purple">Aug 20, 2026</span>
+                                    <span class="text-light-gray fs-7"><i class="fa-solid fa-location-dot me-1"></i> Main Hall</span>
+                                </div>
+                                <h3 class="card-title h5 text-white mb-2">Global Hackathon '26</h3>
+                                <p class="card-text text-light-gray fs-7 mb-4">48 hours to build the future. Prizes, food, and networking included.</p>
+                                <a href="#" class="btn btn-glass-outline w-100">RSVP Now</a>
+                            </div>
+                        </div>
+                    </div>
 
-    <div class="container">
+                    <!-- Event 3 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="glass-card event-card h-100 p-0 overflow-hidden">
+                            <div class="event-img gradient-bg-3"></div>
+                            <div class="p-4">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge bg-orange-soft text-orange">Aug 25, 2026</span>
+                                    <span class="text-light-gray fs-7"><i class="fa-solid fa-location-dot me-1"></i> Auditorium</span>
+                                </div>
+                                <h3 class="card-title h5 text-white mb-2">AI Expert Symposium</h3>
+                                <p class="card-text text-light-gray fs-7 mb-4">Panel discussions with industry leaders on the future of Machine Learning.</p>
+                                <a href="#" class="btn btn-glass-outline w-100">RSVP Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+    </main>
 
-        <div class="hero-content">
-
-
-            <h1>
-
-                Welcome to StudentHub
-
-            </h1>
-
-
-            <p>
-
-                Your digital platform for managing
-                academic activities, student events,
-                and campus resources.
-
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container text-center">
+            <div class="footer-logo mb-3 brand-gradient fw-bold fs-4">
+                <i class="fa-solid fa-graduation-cap me-2"></i>StudentHub
+            </div>
+            <div class="social-links mb-4">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-discord"></i></a>
+            </div>
+            <p class="text-light-gray fs-7 mb-0">
+                &copy; 2026 StudentHub. Designed for the Future.
             </p>
-
-
-            <!-- Bootstrap Button -->
-
-            <a href="#register"
-               class="btn btn-primary btn-lg">
-
-                Register Now
-
-            </a>
-
-
         </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- ==================================================
-     ABOUT SECTION
-     Bootstrap Responsive Grid
-================================================== -->
-
-<section id="about"
-         class="section-padding">
-
-
-    <div class="container">
-
-
-        <h2 class="section-title">
-
-            About StudentHub
-
-        </h2>
-
-
-        <p class="section-description">
-
-            StudentHub is a responsive web platform
-            designed to provide students with easy access
-            to academic information, events, and
-            campus resources.
-
-        </p>
-
-
-        <!-- Bootstrap Grid -->
-
-        <div class="row g-4">
-
-
-            <!-- col-12 = Mobile
-                 col-md-6 = Tablet
-                 col-lg-6 = Desktop -->
-
-            <div class="col-12 col-md-6">
-
-
-                <!-- Bootstrap Card -->
-
-                <div class="card h-100 shadow-sm">
-
-
-                    <div class="card-body">
-
-
-                        <h3 class="card-title">
-
-                            Our Mission
-
-                        </h3>
-
-
-                        <p class="card-text">
-
-                            To create a centralized digital
-                            platform that helps students
-                            access academic and campus
-                            resources easily.
-
-                        </p>
-
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="col-12 col-md-6">
-
-
-                <div class="card h-100 shadow-sm">
-
-
-                    <div class="card-body">
-
-
-                        <h3 class="card-title">
-
-                            Our Vision
-
-                        </h3>
-
-
-                        <p class="card-text">
-
-                            To improve student engagement
-                            and learning experiences through
-                            modern web technologies.
-
-                        </p>
-
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- ==================================================
-     REGISTRATION SECTION
-     Bootstrap Form + Custom Flexbox
-================================================== -->
-
-<section id="register"
-         class="section-padding registration-section">
-
-
-    <div class="container">
-
-
-        <h2 class="section-title">
-
-            Student Registration
-
-        </h2>
-
-
-        <p class="section-description">
-
-            Register as a StudentHub member.
-
-        </p>
-
-
-        <!-- Bootstrap Form -->
-
-        <form class="registration-form">
-
-
-            <!-- Full Name -->
-
-            <div class="mb-3">
-
-
-                <label for="name"
-                       class="form-label">
-
-                    Full Name
-
-                </label>
-
-
-                <input
-                    type="text"
-                    class="form-control"
-                    id="name"
-                    placeholder="Enter your full name"
-                    required>
-
-
-            </div>
-
-
-
-            <!-- Email -->
-
-            <div class="mb-3">
-
-
-                <label for="email"
-                       class="form-label">
-
-                    Email Address
-
-                </label>
-
-
-                <input
-                    type="email"
-                    class="form-control"
-                    id="email"
-                    placeholder="Enter your email"
-                    required>
-
-
-            </div>
-
-
-
-            <!-- Phone -->
-
-            <div class="mb-3">
-
-
-                <label for="phone"
-                       class="form-label">
-
-                    Phone Number
-
-                </label>
-
-
-                <input
-                    type="tel"
-                    class="form-control"
-                    id="phone"
-                    placeholder="Enter your phone number"
-                    required>
-
-
-            </div>
-
-
-
-            <!-- Course -->
-
-            <div class="mb-3">
-
-
-                <label for="course"
-                       class="form-label">
-
-                    Select Course
-
-                </label>
-
-
-                <select
-                    id="course"
-                    class="form-select"
-                    required>
-
-
-                    <option value="">
-
-                        Select Course
-
-                    </option>
-
-
-                    <option>
-
-                        B.Tech Information Technology
-
-                    </option>
-
-
-                    <option>
-
-                        B.Tech Computer Science
-
-                    </option>
-
-
-                    <option>
-
-                        B.Tech Computer Engineering
-
-                    </option>
-
-
-                </select>
-
-            </div>
-
-
-
-            <!-- Bootstrap Button -->
-
-            <button
-                type="submit"
-                class="btn btn-primary">
-
-                Register
-
-            </button>
-
-
-        </form>
-
-    </div>
-
-</section>
-
-
-
-<!-- ==================================================
-     DASHBOARD SECTION
-     Bootstrap Grid + Cards
-================================================== -->
-
-<section id="dashboard"
-         class="section-padding">
-
-
-    <div class="container">
-
-
-        <h2 class="section-title">
-
-            Student Dashboard
-
-        </h2>
-
-
-        <p class="section-description">
-
-            View your academic activities and
-            student information.
-
-        </p>
-
-
-        <!-- Bootstrap Responsive Grid -->
-
-        <div class="row g-4">
-
-
-            <!-- Attendance -->
-
-            <div class="col-12 col-sm-6 col-lg-3">
-
-
-                <div class="dashboard-card">
-
-
-                    <h3>
-
-                        Attendance
-
-                    </h3>
-
-
-                    <div class="dashboard-value">
-
-                        85%
-
-                    </div>
-
-
-                    <p>
-
-                        Overall Attendance
-
-                    </p>
-
-
-                </div>
-
-            </div>
-
-
-
-            <!-- Assignments -->
-
-            <div class="col-12 col-sm-6 col-lg-3">
-
-
-                <div class="dashboard-card">
-
-
-                    <h3>
-
-                        Assignments
-
-                    </h3>
-
-
-                    <div class="dashboard-value">
-
-                        8
-
-                    </div>
-
-
-                    <p>
-
-                        Completed Assignments
-
-                    </p>
-
-
-                </div>
-
-            </div>
-
-
-
-            <!-- Events -->
-
-            <div class="col-12 col-sm-6 col-lg-3">
-
-
-                <div class="dashboard-card">
-
-
-                    <h3>
-
-                        Events
-
-                    </h3>
-
-
-                    <div class="dashboard-value">
-
-                        3
-
-                    </div>
-
-
-                    <p>
-
-                        Upcoming Events
-
-                    </p>
-
-
-                </div>
-
-            </div>
-
-
-
-            <!-- Notifications -->
-
-            <div class="col-12 col-sm-6 col-lg-3">
-
-
-                <div class="dashboard-card">
-
-
-                    <h3>
-
-                        Notifications
-
-                    </h3>
-
-
-                    <div class="dashboard-value">
-
-                        5
-
-                    </div>
-
-
-                    <p>
-
-                        New Notifications
-
-                    </p>
-
-
-                </div>
-
-            </div>
-
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- ==================================================
-     EVENTS SECTION
-     Bootstrap Grid + Cards
-================================================== -->
-
-<section id="events"
-         class="section-padding events-section">
-
-
-    <div class="container">
-
-
-        <h2 class="section-title">
-
-            Upcoming Events
-
-        </h2>
-
-
-        <p class="section-description">
-
-            Explore upcoming technical and
-            academic events.
-
-        </p>
-
-
-        <!-- Bootstrap Responsive Grid -->
-
-        <div class="row g-4">
-
-
-            <!-- Event 1 -->
-
-            <div class="col-12 col-md-6 col-lg-4">
-
-
-                <div class="card event-card h-100 shadow-sm">
-
-
-                    <div class="card-body">
-
-
-                        <span class="event-date">
-
-                            10 AUG 2026
-
-                        </span>
-
-
-                        <h3 class="card-title mt-3">
-
-                            Web Development Workshop
-
-                        </h3>
-
-
-                        <p class="card-text">
-
-                            Learn modern web development
-                            technologies and responsive
-                            UI design.
-
-                        </p>
-
-
-                        <a href="#"
-                           class="btn btn-primary">
-
-                            View Details
-
-                        </a>
-
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- Event 2 -->
-
-            <div class="col-12 col-md-6 col-lg-4">
-
-
-                <div class="card event-card h-100 shadow-sm">
-
-
-                    <div class="card-body">
-
-
-                        <span class="event-date">
-
-                            20 AUG 2026
-
-                        </span>
-
-
-                        <h3 class="card-title mt-3">
-
-                            Hackathon 2026
-
-                        </h3>
-
-
-                        <p class="card-text">
-
-                            Participate in an exciting
-                            coding challenge and develop
-                            innovative solutions.
-
-                        </p>
-
-
-                        <a href="#"
-                           class="btn btn-primary">
-
-                            View Details
-
-                        </a>
-
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- Event 3 -->
-
-            <div class="col-12 col-md-6 col-lg-4">
-
-
-                <div class="card event-card h-100 shadow-sm">
-
-
-                    <div class="card-body">
-
-
-                        <span class="event-date">
-
-                            25 AUG 2026
-
-                        </span>
-
-
-                        <h3 class="card-title mt-3">
-
-                            Technology Expert Talk
-
-                        </h3>
-
-
-                        <p class="card-text">
-
-                            Explore emerging technologies
-                            with experienced industry experts.
-
-                        </p>
-
-
-                        <a href="#"
-                           class="btn btn-primary">
-
-                            View Details
-
-                        </a>
-
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-        </div>
-
-    </div>
-
-</section>
-
-
-</main>
-
-
-
-<!-- ==================================================
-     FOOTER
-================================================== -->
-
-<footer class="site-footer">
-
-
-    <div class="container">
-
-
-        <p class="mb-0">
-
-            &copy; 2026 StudentHub.
-            All Rights Reserved.
-
-        </p>
-
-
-    </div>
-
-</footer>
-
-
-
-<!-- ==================================================
-     BOOTSTRAP JAVASCRIPT
-     Required for Mobile Navbar
-================================================== -->
-
-<script
-    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
-</script>
-
-
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Navbar Scroll Script for Glass Effect -->
+    <script>
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.custom-navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
 </body>
-
 </html>
